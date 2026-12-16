@@ -1,0 +1,101 @@
+/* ==========================================================================
+   VERIDIAN LABS — 3-Layer Design Token Spine
+   Soft Typography: C059 (Century Schoolbook Display) + Liberation Sans (Body)
+   Themes: herbarium-paper (default), mist-sage, botanical-ink
+   ========================================================================== */
+
+:root {
+  --font-display: 'C059', 'Century Schoolbook', 'Georgia', serif;
+  --font-body: 'Liberation Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.78rem;
+  --text-sm: 0.89rem;
+  --text-base: 1rem;
+  --text-lg: 1.14rem;
+  --text-xl: clamp(1.3rem, 1.8vw, 1.54rem);
+  --text-2xl: clamp(1.76rem, 2.7vw, 2.34rem);
+  --text-3xl: clamp(2.18rem, 4.0vw, 3.36rem);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  --ease-botanical: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-soft: cubic-bezier(0.25, 0.8, 0.25, 1);
+  --dur-fast: 180ms;
+  --dur-med: 360ms;
+  --dur-slow: 740ms;
+
+  --container-max: 1200px;
+}
+
+/* Theme 1: Herbarium Paper (Default Warm Academic Light) */
+:root,
+[data-theme="herbarium-paper"] {
+  --bg: #F7F6F0;
+  --bg-alt: #EEECE3;
+  --surface: #FDFDF9;
+  --surface-muted: #E9E7DC;
+  --fg: #1F2922;
+  --fg-muted: #4E5B52;
+  --fg-subtle: #717E75;
+  --border: rgba(31, 41, 34, 0.11);
+  --border-strong: rgba(31, 41, 34, 0.22);
+  --accent: #2F6B4F;
+  --accent-hover: #24553E;
+  --accent-soft: rgba(47, 107, 79, 0.12);
+  --accent-fg: #FDFDF9;
+  --secondary: #8C6A3E;
+  --secondary-soft: rgba(140, 106, 62, 0.14);
+  --shadow-soft: 0 14px 36px rgba(31, 41, 34, 0.06);
+  --shadow-card: 0 8px 22px rgba(31, 41, 34, 0.05);
+  --veil-bg: #E9E7DC;
+  --focus-ring: 0 0 0 3px rgba(47, 107, 79, 0.34);
+}
+
+/* Theme 2: Mist Sage (Cool Conservatory Light) */
+[data-theme="mist-sage"] {
+  --bg: #EDF2EE;
+  --bg-alt: #E2EAE4;
+  --surface: #F8FBF8;
+  --surface-muted: #DCE6DF;
+  --fg: #1B2620;
+  --fg-muted: #46584E;
+  --fg-subtle: #66796F;
+  --border: rgba(27, 38, 32, 0.11);
+  --border-strong: rgba(27, 38, 32, 0.22);
+  --accent: #356352;
+  --accent-hover: #284E40;
+  --accent-soft: rgba(53, 99, 82, 0.13);
+  --accent-fg: #F8FBF8;
+  --secondary: #7F6340;
+  --secondary-soft: rgba(127, 99, 64, 0.13);
+  --shadow-soft: 0 14px 36px rgba(27, 38, 32, 0.06);
+  --shadow-card: 0 8px 22px rgba(27, 38, 32, 0.05);
+  --veil-bg: #DCE6DF;
+  --focus-ring: 0 0 0 3px rgba(53, 99, 82, 0.34);
+}
+
+/* Theme 3: Botanical Ink (Calm Evening Study Dark) */
+[data-theme="botanical-ink"] {
+  --bg: #151B17;
+  --bg-alt: #1C231F;
+  --surface: #1F2822;
+  --surface-muted: #29342D;
+  --fg: #EDF2EC;
+  --fg-muted: #BDC9C0;
+  --fg-subtle: #92A196;
+  --border: rgba(237, 242, 236, 0.11);
+  --border-strong: rgba(237, 242, 236, 0.22);
+  --accent: #78B896;
+  --accent-hover: #8DC8A8;
+  --accent-soft: rgba(120, 184, 150, 0.16);
+  --accent-fg: #151B17;
+  --secondary: #CCA672;
+  --secondary-soft: rgba(204, 166, 114, 0.16);
+  --shadow-soft: 0 18px 44px rgba(0, 0, 0, 0.36);
+  --shadow-card: 0 10px 26px rgba(0, 0, 0, 0.28);
+  --veil-bg: #1C231F;
+  --focus-ring: 0 0 0 3px rgba(120, 184, 150, 0.4);
+}
